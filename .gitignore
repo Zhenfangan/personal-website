@@ -7,5 +7,7 @@ portfolio-pictures/
 .DS_Store
 Thumbs.db
 .claude/
+# 内部设计文档与实施计划：仅保留在本地，不进这个 public 仓库
+docs/
 Zhenfang An _ PhD Candidate - South China University of Technology.html
 Zhenfang An _ PhD Candidate - South China University of Technology_files/
