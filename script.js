@@ -148,12 +148,4 @@
     img.setAttribute('draggable', 'false');
     img.addEventListener('dragstart', function (e) { e.preventDefault(); });
   });
-
-  // Disable common save shortcuts on images
-  document.addEventListener('keydown', function (e) {
-    if ((e.ctrlKey || e.metaKey) && e.key === 's') {
-      e.preventDefault();
-      return false;
-    }
-  });
 })();
