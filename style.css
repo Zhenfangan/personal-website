@@ -130,6 +130,15 @@ main section:nth-child(odd) { background: var(--white); }
 .focus-item h3 { font-size: 1.05rem; font-weight: 600; margin-bottom: 8px; }
 .focus-item p { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.8; }
 
+/* ── Computational Approach ── */
+.methods-grid .focus-item:last-child { grid-column: 1 / -1; }
+.methods-note {
+  margin-top: 44px; padding-top: 20px;
+  border-top: 1px solid var(--border-light);
+  font-size: 0.84rem; color: var(--text-muted);
+  line-height: 1.8; font-style: italic;
+}
+
 /* ── Portfolio Slider ── */
 #portfolio {
   background: #e8e6e0;

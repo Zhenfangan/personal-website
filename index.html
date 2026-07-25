@@ -31,6 +31,7 @@
       <ul id="nav-menu">
         <li><a href="#about">About</a></li>
         <li><a href="#research">Research</a></li>
+        <li><a href="#methods">Methods</a></li>
         <li><a href="#portfolio">Portfolio</a></li>
         <li><a href="#publications">Publications</a></li>
         <li><a href="#awards">Awards</a></li>
@@ -131,6 +132,31 @@
             <p>Developing data-driven diagnostic toolkits and evaluation frameworks that translate complex theoretical models and empirical field data into practical, resilient spatial design solutions.</p>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section id="methods">
+      <div class="container">
+        <h2 class="section-title">Computational Approach</h2>
+        <div class="divider"></div>
+        <div class="focus-grid methods-grid">
+          <div class="focus-item">
+            <span class="focus-num">01</span>
+            <h3>Geometry-as-Code Simulation Pipeline</h3>
+            <p>Agent-based simulation platforms freeze a model's geometry at initialization, which makes conventionally built models unusable for parametric design search. I developed a pipeline that regenerates the entire spatial substrate programmatically at every run &mdash; 396 walls, 170 target lines and 6 service-with-line assemblies (24 queue paths, 24 service points) rebuilt from a single baseline dataset, verified against the hand-drawn reference including curved geometry. A frozen simulation model becomes a scriptable design-experiment platform.</p>
+          </div>
+          <div class="focus-item">
+            <span class="focus-num">02</span>
+            <h3>Cross-Language Parametric Data Channel</h3>
+            <p>A verified Python &harr; simulation-engine loop drives automated batch experiments: a design vector is injected, the geometry rebuilds under mutation, and performance observations return to Python for analysis &mdash; closing the loop between architectural parameters and quantified spatial performance without manual intervention.</p>
+          </div>
+          <div class="focus-item">
+            <span class="focus-num">03</span>
+            <h3>Human&ndash;AI Collaborative Research Workflow</h3>
+            <p>My computational work is developed through a structured human&ndash;AI workflow in which domain judgement and algorithmic implementation are explicitly separated: architectural definitions serve as first-order constraints on geometric algorithms, while runtime observation &mdash; not structural verification &mdash; remains the arbiter of correctness. This discipline has produced reusable methods for extracting spatial topology from incomplete architectural geometry.</p>
+          </div>
+        </div>
+        <p class="methods-note">Engineering practice extends beyond research code: independently delivers production software end-to-end, including a cross-platform mobile application with its own CI/CD and distribution pipeline.</p>
       </div>
     </section>
 
