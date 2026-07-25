@@ -317,3 +317,49 @@ footer { padding: 36px 0; border-top: 1px solid var(--border); background: var(-
   #nav-toggle { display: flex; }
 
 }
+
+/* ── Portfolio Lightbox ── */
+.folio-page-wrap img { cursor: zoom-in; }
+
+.lightbox {
+  position: fixed; inset: 0; z-index: 2000;
+  background: rgba(18,18,18,0.95);
+  display: none; overflow: hidden;
+}
+.lightbox.open { display: block; }
+
+.lightbox-stage {
+  position: absolute; inset: 0;
+  cursor: grab; touch-action: none;
+}
+.lightbox-stage.grabbing { cursor: grabbing; }
+.lightbox-stage img {
+  position: absolute; top: 0; left: 0;
+  max-width: none; max-height: none;
+  transform-origin: 0 0;
+  -webkit-user-drag: none; user-select: none;
+  will-change: transform;
+}
+
+.lightbox-close {
+  position: absolute; top: 16px; right: 22px; z-index: 3;
+  width: 40px; height: 40px;
+  background: none; border: none;
+  color: rgba(255,255,255,0.75); font-size: 2rem; line-height: 1;
+  cursor: pointer; transition: color 0.2s;
+}
+.lightbox-close:hover { color: #fff; }
+
+.lightbox-hint {
+  position: absolute; bottom: 22px; left: 50%; transform: translateX(-50%);
+  z-index: 3; pointer-events: none;
+  color: rgba(255,255,255,0.45);
+  font-family: var(--sans); font-size: 0.72rem; letter-spacing: 0.5px;
+  transition: opacity 0.5s;
+}
+.lightbox-hint.faded { opacity: 0; }
+
+@media (max-width: 768px) {
+  .lightbox-hint { font-size: 0.64rem; bottom: 14px; }
+  .lightbox-close { top: 10px; right: 14px; }
+}
