@@ -1,3 +1,3 @@
+# 本站不公开收录：仅供持有链接者（套磁导师等）访问
 User-agent: *
-Allow: /
-Sitemap: https://zhenfangan.github.io/sitemap.xml
+Disallow: /
