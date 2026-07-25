@@ -81,6 +81,22 @@ nav {
 .hero-title { font-size: 1rem; font-weight: 500; color: var(--text); margin-bottom: 2px; }
 .hero-subtitle { font-size: 0.92rem; color: var(--text-secondary); margin-bottom: 22px; }
 .hero-description { font-size: 0.92rem; color: var(--text-secondary); max-width: 500px; margin-bottom: 26px; line-height: 1.85; }
+.hero-keywords {
+  font-size: 0.76rem; color: var(--text-muted);
+  letter-spacing: 0.4px; line-height: 2.1;
+  max-width: 500px; margin-bottom: 24px;
+}
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+.hero-btn {
+  display: inline-block;
+  font-size: 0.76rem; font-weight: 500; letter-spacing: 0.7px;
+  color: var(--text); text-decoration: none;
+  border: 1px solid var(--text); padding: 8px 18px;
+  transition: background 0.25s, color 0.25s;
+}
+.hero-btn:hover { background: var(--text); color: var(--white); }
+.hero-btn-ghost { border-color: var(--border); color: var(--text-secondary); }
+.hero-btn-ghost:hover { background: var(--text-secondary); color: var(--white); border-color: var(--text-secondary); }
 .hero-meta { display: flex; gap: 28px; font-size: 0.84rem; color: var(--text-muted); }
 .hero-meta strong { color: var(--text-secondary); font-weight: 500; margin-right: 6px; }
 
