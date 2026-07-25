@@ -86,6 +86,7 @@ nav {
   letter-spacing: 0.4px; line-height: 2.1;
   max-width: 500px; margin-bottom: 24px;
 }
+/* 以下按钮样式当前未被使用，为将来的 Google Scholar / ORCID 链接预留（见 index.html hero 区注释） */
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
 .hero-btn {
   display: inline-block;
