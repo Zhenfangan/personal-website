@@ -2,7 +2,7 @@
 (function () {
   var IMG_DIR = 'portfolio_pages/';
   var PFX = 'Portfolio_Zhenfang_An-逐页转图片-';
-  var TOTAL = 18;
+  var TOTAL = 25;
   var images = [];
   for (var i = 0; i < TOTAL; i++) {
     images.push(IMG_DIR + PFX + String(i + 1).padStart(5, '0') + '.jpg');
@@ -22,6 +22,9 @@
     var wrap = document.createElement('div');
     wrap.className = 'folio-page-wrap';
     var img = document.createElement('img');
+    /* 25 页合计约 17MB，只让前两页立即加载，其余交给浏览器延迟加载。
+       loading 必须先于 src 赋值才生效。 */
+    img.loading = j < 2 ? 'eager' : 'lazy';
     img.src = images[j];
     img.alt = 'Page ' + (j + 1);
     wrap.appendChild(img);
